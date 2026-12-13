@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <div align="center">
 
 <img src="./assets/neural-banner.svg" alt="Himanshi, AI/ML Engineer" width="100%"/>
@@ -487,7 +489,7 @@ If you're learning AI/ML, building in public, or want to team up on a project �
 
 <br/>
 
-[⬆️ Back to top](#top)
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86%20Back%20to%20Top-2E86C1?style=for-the-badge" alt="Back to top" /></a>
 
 <sub>⭐ Thanks for stopping by — try the live demos above, and feel free to reach out!</sub>
 
