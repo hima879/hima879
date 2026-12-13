@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshi-82319a323)
 [![X](https://img.shields.io/badge/X-Daily%20Progress-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Himanshi1286)
 [![Hashnode](https://img.shields.io/badge/Hashnode-Read%20Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@Himanshicom)
-[![Live Project](https://img.shields.io/badge/Live%20Project-Try%20It-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://onlineretailanalyticsproject-8wzfxzycjxgqmxcutnp8ef.streamlit.app/)
+[![Certificates](https://img.shields.io/badge/Certificates-View%20All-2ea043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hima879/My-Certificates)
 
 <img src="https://komarev.com/ghpvc/?username=hima879&label=Profile%20Views&color=2E86C1&style=flat-square" alt="profile views" />
 
@@ -25,8 +25,8 @@
 
 | 👀 If you're a... | 🎯 Start here |
 |:---|:---|
-| **Recruiter / hiring manager** | [Featured Project](#featured-project) · [Certifications](#certifications) · [Tech Stack](#tech-stack) |
-| **Fellow learner** | [Learning Roadmap](#learning-roadmap) · [X](https://x.com/Himanshi1286) · [Blog](https://hashnode.com/@Himanshicom) |
+| **Recruiter / hiring manager** | [Projects](#projects) · [Certifications](#certifications) · [Tech Stack](#tech-stack) |
+| **Fellow learner** | [Learning Hub](#learning-hub) · [Roadmap](#learning-roadmap) · [X](https://x.com/Himanshi1286) · [Blog](https://hashnode.com/@Himanshicom) |
 | **Collaborator** | [Hackathons](#hackathons) · [Connect](#lets-connect) |
 | **Just curious** | [About Me](#about-me) · [Stats](#github-stats) |
 
@@ -69,7 +69,7 @@ himanshi@ai-lab:~$ status
 
 I build **practical, end-to-end AI/ML solutions** — not notebooks that stop at `model.fit()`.
 
-I care about the **full pipeline**: clean data, thoughtful feature engineering, tuned models, and real deployment.
+I care about the **full pipeline**: clean data, thoughtful feature engineering, tuned models, and real deployment. Every project below ships as a **live app**.
 
 Every project I build, every concept I crack, and every mistake I make gets documented — here, on X, and on my blog. If you're on a similar journey, let's connect and grow together. 🌱
 
@@ -100,6 +100,198 @@ Every project I build, every concept I crack, and every mistake I make gets docu
 <div align="center">
 <img src="./assets/pipeline.svg" alt="Animated ML pipeline: collect, clean, train, evaluate, deploy" width="100%"/>
 </div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+
+## Projects
+
+> Three projects, three live demos. Click any **Live Demo** button to try them in your browser. 👇
+
+### 🍕 Food Delivery Time Prediction &nbsp;<sup>⭐ flagship</sup>
+
+<div align="center">
+
+<a href="https://food-delivery-time-prediction-fjbdyvegs5jswszygsmptp.streamlit.app/">
+<img src="https://readme-typing-svg.demolab.com/?lines=Predict+how+long+your+food+will+take+%F0%9F%9B%B5&font=Fira%20Code&weight=700&size=22&center=true&vCenter=true&width=620&height=45&duration=2500&pause=2000&color=FF4B4B&repeat=false" alt="Food Delivery Time Prediction" />
+</a>
+
+![R² Score](https://img.shields.io/badge/R²-0.82-success?style=for-the-badge)
+![Model](https://img.shields.io/badge/Best%20Model-HistGradientBoosting-2E86C1?style=for-the-badge)
+![EDA](https://img.shields.io/badge/EDA-10%20Visualizations-blueviolet?style=for-the-badge)
+
+</div>
+
+An end-to-end ML project that predicts delivery time (in minutes) from distance, weather, traffic density, order time, city, vehicle type and concurrent deliveries. It compares **Linear Regression, Random Forest and HistGradientBoosting**, then automatically deploys the best one — which explains **~82% of the variance**, a 42-point R² jump over the linear baseline.
+
+- 📐 **Real feature engineering:** Haversine distance from GPS coordinates, order hour, weekday, 1.5×IQR outlier removal
+- 🧱 **Clean OOP design:** a `DeliveryTimeModel` class handles encoding, scaling, training, evaluation and saving
+- 🖥️ **Two-page Streamlit app:** a **Predict** page (live form, route map, downloadable report) and a **Dashboard** page (metrics + EDA gallery)
+
+`Python` · `Pandas` · `scikit-learn` · `Streamlit` · `Matplotlib/Seaborn`
+
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://food-delivery-time-prediction-fjbdyvegs5jswszygsmptp.streamlit.app/)
+[![Code](https://img.shields.io/badge/💻%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hima879/food-delivery-time-prediction)
+
+<details>
+<summary><b>🔍 Peek under the hood</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    A([📦 Raw JSON/CSV]) --> B[🧹 Clean<br/>imputation + IQR outliers]
+    B --> C[📐 Features<br/>distance, hour, weekday]
+    C --> D[🤖 Train 3 models]
+    D --> E{🏆 Best by R²}
+    E --> F[HistGradientBoosting<br/>R² ≈ 0.82]
+    F --> G([🌐 Streamlit app])
+
+    style A fill:#2E86C1,stroke:#fff,color:#fff
+    style F fill:#2ea043,stroke:#fff,color:#fff
+    style G fill:#FF4B4B,stroke:#fff,color:#fff
+```
+
+</details>
+
+---
+
+### 🎬 Movie Recommendation System &nbsp;<sup>simple &amp; fun</sup>
+
+*Can't decide what to watch? Let cosine similarity pick for you.*
+
+A content-based recommender over **4,800+ movies**. Pick a title and instantly get **5 similar movies** with live posters fetched in parallel from multiple free sources — no API key needed.
+
+`Python` · `Pandas` · `scikit-learn` · `NLTK` · `Streamlit`
+
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://movie-recommendation-system-hggv3rsf7watxb2xyvo9sb.streamlit.app/)
+[![Code](https://img.shields.io/badge/💻%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hima879/Movie-Recommendation-System)
+
+<details>
+<summary><b>🔍 How does it recommend?</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    A[🎬 TMDB 5000] --> B[🏷️ Combine overview,<br/>genres, cast, crew]
+    B --> C[✂️ Stemming]
+    C --> D[🔢 CountVectorizer<br/>5,000 features]
+    D --> E[📐 Cosine similarity]
+    E --> F([🍿 Top 5 movies])
+
+    style A fill:#2E86C1,stroke:#fff,color:#fff
+    style F fill:#FF4B4B,stroke:#fff,color:#fff
+```
+
+</details>
+
+---
+
+### 📊 Online Retail Analytics Dashboard
+
+Turns raw online retail transaction data into **actionable business insights** — data cleaning, exploratory analysis and interactive visualizations, deployed as a live web app.
+
+`Python` · `Pandas` · `Streamlit` · `Matplotlib/Seaborn` · `Data Analysis`
+
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://onlineretailanalyticsproject-8wzfxzycjxgqmxcutnp8ef.streamlit.app/)
+
+<details>
+<summary><b>🔍 Peek under the hood</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    A([🛒 Raw transactions]) --> B[🧹 Data cleaning<br/>Pandas]
+    B --> C[🔎 Exploratory analysis<br/>Matplotlib / Seaborn]
+    C --> D[📊 Interactive visuals<br/>Streamlit]
+    D --> E([🌐 Live web app])
+
+    style A fill:#2E86C1,stroke:#fff,color:#fff
+    style E fill:#FF4B4B,stroke:#fff,color:#fff
+```
+
+</details>
+
+<details>
+<summary><b>📌 All my repos at a glance</b></summary>
+<br/>
+
+<div align="center">
+
+<a href="https://github.com/hima879/food-delivery-time-prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=food-delivery-time-prediction&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="food-delivery-time-prediction" /></a>
+<a href="https://github.com/hima879/Movie-Recommendation-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Movie-Recommendation-System&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Movie-Recommendation-System" /></a>
+<a href="https://github.com/hima879/Machine-learning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Machine-learning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Machine-learning" /></a>
+<a href="https://github.com/hima879/Artificial-Intelligence"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Artificial-Intelligence&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Artificial-Intelligence" /></a>
+<a href="https://github.com/hima879/Deep-Learning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Deep-Learning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Deep-Learning" /></a>
+<a href="https://github.com/hima879/My-Certificates"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=My-Certificates&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="My-Certificates" /></a>
+
+</div>
+
+</details>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+
+## Learning Hub
+
+My AI / ML / DL journey, built in public. Each repo is a living notebook:
+
+<div align="center">
+
+| | Repo | What's inside | Status |
+|:---:|:---|:---|:---|
+| 🧠 | **[Artificial-Intelligence](https://github.com/hima879/Artificial-Intelligence)** | Daily AI-engineering progress: LLMs, RAG, agents, evals, deployment | 🌱 Roadmap set, building |
+| 🤖 | **[Machine-learning](https://github.com/hima879/Machine-learning)** | Hands-on ML implementations with code, explanations and visualizations | 📈 Growing |
+| 🔥 | **[Deep-Learning](https://github.com/hima879/Deep-Learning)** | Deep learning practice and experiments | 🚧 Just getting started |
+
+</div>
+
+<details>
+<summary><b>🗺️ AI engineering roadmap (from my Artificial-Intelligence repo)</b></summary>
+<br/>
+
+- [ ] LLMs 101: tokens, context window, temperature
+- [ ] Prompt engineering patterns (few-shot, CoT, structured output)
+- [ ] Embeddings & vector search
+- [ ] RAG (Retrieval-Augmented Generation)
+- [ ] Function calling & tool use
+- [ ] Agents & orchestration
+- [ ] Fine-tuning vs. RAG vs. prompting (when to use what)
+- [ ] Evals & observability
+- [ ] Deployment & inference optimization
+
+</details>
+
+### Learning Roadmap
+
+<div align="center">
+
+![Status](https://img.shields.io/badge/Status-Actively%20Building-success?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Deep%20Learning%20%26%20LLMs-blueviolet?style=flat-square)
+![Mode](https://img.shields.io/badge/Mode-Build%20in%20Public-2E86C1?style=flat-square)
+
+</div>
+
+```mermaid
+flowchart LR
+    A[🐍 Python & SQL] --> B[📊 Data Science]
+    B --> C[🤖 Core ML]
+    C --> D[🧠 Deep Learning]
+    D --> E[💬 LLMs]
+    E --> F[🔎 RAG & Agents]
+    F --> G[🚀 Ship AI apps]
+
+    style A fill:#2ea043,stroke:#fff,color:#fff
+    style B fill:#2ea043,stroke:#fff,color:#fff
+    style C fill:#2ea043,stroke:#fff,color:#fff
+    style D fill:#2E86C1,stroke:#fff,color:#fff
+    style E fill:#2E86C1,stroke:#fff,color:#fff
+    style F fill:#30363d,stroke:#6DD5FA,color:#fff,stroke-dasharray: 5 5
+    style G fill:#30363d,stroke:#6DD5FA,color:#fff,stroke-dasharray: 5 5
+```
+
+> 🟢 done &nbsp;·&nbsp; 🔵 in progress &nbsp;·&nbsp; ⚪ up next
+
+| 📅 Daily | ✍️ Long-form |
+|:---|:---|
+| Progress, learnings and small wins on **[X (Twitter)](https://x.com/Himanshi1286)** | Deeper breakdowns on my **[Hashnode blog](https://hashnode.com/@Himanshicom)**, expanding past Day 13 with more AI/ML content |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
@@ -139,7 +331,7 @@ Every project I build, every concept I crack, and every mistake I make gets docu
 ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-`Machine Learning Concepts` · `Feature Engineering` · `Data Preprocessing` · `Hyperparameter Tuning` · `Model Deployment`
+`Machine Learning Concepts` · `Feature Engineering` · `Data Preprocessing` · `Hyperparameter Tuning` · `Model Deployment` · `NLP (NLTK)` · `Recommender Systems`
 
 </details>
 
@@ -184,100 +376,39 @@ Every project I build, every concept I crack, and every mistake I make gets docu
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/JetBrains%20Tools-000000?style=for-the-badge&logo=jetbrains&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </details>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## Featured Project
-
-<div align="center">
-
-<a href="https://onlineretailanalyticsproject-8wzfxzycjxgqmxcutnp8ef.streamlit.app/">
-<img src="https://readme-typing-svg.demolab.com/?lines=%F0%9F%93%8A+Online+Retail+Analytics+Dashboard&font=Fira%20Code&weight=700&size=26&center=true&vCenter=true&width=620&height=50&duration=2500&pause=2000&color=FF4B4B&repeat=false" alt="Online Retail Analytics Dashboard" />
-</a>
-
-An end-to-end analytics dashboard that turns raw online retail transaction data into **actionable business insights** — data cleaning, exploratory analysis, and interactive visualizations, deployed as a live web app.
-
-`Python` · `Pandas` · `Streamlit` · `Matplotlib/Seaborn` · `Data Analysis`
-
-<a href="https://onlineretailanalyticsproject-8wzfxzycjxgqmxcutnp8ef.streamlit.app/">
-<img src="https://img.shields.io/badge/🚀%20Try%20the%20Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Try the Live Demo" />
-</a>
-
-</div>
-
-<details>
-<summary><b>🔍 Peek under the hood</b></summary>
-<br/>
-
-```mermaid
-flowchart LR
-    A([🛒 Raw transactions]) --> B[🧹 Data cleaning<br/>Pandas]
-    B --> C[🔎 Exploratory analysis<br/>Matplotlib / Seaborn]
-    C --> D[📊 Interactive visuals<br/>Streamlit]
-    D --> E([🌐 Live web app])
-
-    style A fill:#2E86C1,stroke:#fff,color:#fff
-    style E fill:#FF4B4B,stroke:#fff,color:#fff
-```
-
-</details>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## Learning Roadmap
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/Status-Actively%20Building-success?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Deep%20Learning%20%26%20LLMs-blueviolet?style=flat-square)
-![Mode](https://img.shields.io/badge/Mode-Build%20in%20Public-2E86C1?style=flat-square)
-
-</div>
-
-I'm deep-diving into **advanced ML algorithms**, **deep learning**, and **LLMs** — implementing everything hands-on rather than just studying theory.
-
-```mermaid
-flowchart LR
-    A[🐍 Python & SQL] --> B[📊 Data Science]
-    B --> C[🤖 Core ML]
-    C --> D[🧠 Deep Learning]
-    D --> E[💬 LLMs]
-    E --> F[🚀 Shipping AI apps]
-
-    style A fill:#2ea043,stroke:#fff,color:#fff
-    style B fill:#2ea043,stroke:#fff,color:#fff
-    style C fill:#2ea043,stroke:#fff,color:#fff
-    style D fill:#2E86C1,stroke:#fff,color:#fff
-    style E fill:#2E86C1,stroke:#fff,color:#fff
-    style F fill:#30363d,stroke:#6DD5FA,color:#fff,stroke-dasharray: 5 5
-```
-
-> 🟢 done &nbsp;·&nbsp; 🔵 in progress &nbsp;·&nbsp; ⚪ up next
-
-| 📅 Daily | ✍️ Long-form |
-|:---|:---|
-| Progress, learnings and small wins on **[X (Twitter)](https://x.com/Himanshi1286)** | Deeper breakdowns on my **[Hashnode blog](https://hashnode.com/@Himanshicom)**, expanding past Day 13 with more AI/ML content |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## Certifications
 
+Every certificate is organized, with proof, in **[📂 My-Certificates](https://github.com/hima879/My-Certificates)**.
+
 <details open>
 <summary><b>🎓 Click to collapse / expand</b></summary>
 <br/>
 
-| | Certification | Issuer / Type |
+| | Certification | Issuer |
 |:---:|:---|:---|
-| 🎓 | **Generative AI with Machine Learning** | Internship Training |
-| 🐍 | **Python Programming** | Course Completion |
-| 🗄️ | **SQL** | Course Completion |
-| 🎨 | **UI Designing** | Bootcamp |
-| 📊 | **Data Science** | Training & Workshop |
-| 🤖 | **AI for Everything** | Online Internship — *Pantech Solutions* |
+| 🤖 | **Generative AI with Machine Learning** (6-week internship) | Remarkskill Education |
+| 🤖 | **AI for Everything** (online internship) | Pantech Prolabs |
+| 📊 | **Data Science with Python** (15-day workshop) | AIBO8 |
+| 🐍 | **Basics of Python** | Infosys |
+| 🐍 | **Python Beginners Course** | Scaler |
+| 🐍 | **Python (Basic)** | HackerRank |
+| 🗄️ | **SQL for Beginners** | Scaler |
+| 🗄️ | **SQL (Basic)** and **SQL (Intermediate)** | HackerRank |
+| 💻 | **C Programming** | Infosys |
+| 🎨 | **Figma Bootcamp** (UI/UX design) | LetsUpgrade |
 
 </details>
+
+### 🏅 Achievements
+
+![LeetCode 50 Days](https://img.shields.io/badge/LeetCode-50%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![LeetCode 100 Days](https://img.shields.io/badge/LeetCode-100%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 
 ## Hackathons
 
@@ -286,7 +417,7 @@ flowchart LR
 | 🏆 Hackathon | 🎯 Participation |
 |:---:|:---:|
 | **Hack2Skills** | 2 Hackathons |
-| **Smart India Hackathon (SIH)** | 1 Participation |
+| **Smart India Hackathon (SIH)** | 1 Participation (internal round, 2025) |
 
 </div>
 
@@ -358,7 +489,7 @@ If you're learning AI/ML, building in public, or want to team up on a project �
 
 [⬆️ Back to top](#top)
 
-<sub>⭐ Thanks for stopping by — check out the live dashboard above, and feel free to reach out!</sub>
+<sub>⭐ Thanks for stopping by — try the live demos above, and feel free to reach out!</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DD5FA,50:2E86C1,100:0F2027&height=140&section=footer&animation=twinkling" width="100%"/>
 
