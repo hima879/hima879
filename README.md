@@ -409,8 +409,9 @@ Every certificate is organized, with proof, in **[📂 My-Certificates](https://
 
 ### 🏅 Achievements
 
-![LeetCode 50 Days](https://img.shields.io/badge/LeetCode-50%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![LeetCode 100 Days](https://img.shields.io/badge/LeetCode-100%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+[![LeetCode 50 Days](https://img.shields.io/badge/LeetCode-50%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/hima879/My-Certificates/blob/main/Achievements/50-Days-Badge-2026.png)
+[![LeetCode 100 Days](https://img.shields.io/badge/LeetCode-100%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/hima879/My-Certificates/blob/main/Achievements/100-Days-Badge-2026.png)
+[![LeetCode 200 Days](https://img.shields.io/badge/LeetCode-200%20Days%20Badge-FF6B00?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/hima879/My-Certificates/blob/main/Achievements/200-Days-Badge-2026.png)
 
 ## Hackathons
 
