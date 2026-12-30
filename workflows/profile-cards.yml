@@ -1,0 +1,103 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "30 0 * * *"      # once a day
+  workflow_dispatch:          # run manually from the Actions tab
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-cards.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stats
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA&icon_color=2E86C1
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin food-delivery-time-prediction
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=food-delivery-time-prediction&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA
+          path: profile/pin-food-delivery-time-prediction.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin Movie-Recommendation-System
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Movie-Recommendation-System&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA
+          path: profile/pin-Movie-Recommendation-System.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin Machine-learning
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Machine-learning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA
+          path: profile/pin-Machine-learning.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin Artificial-Intelligence
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Artificial-Intelligence&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA
+          path: profile/pin-Artificial-Intelligence.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin Deep-Learning
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Deep-Learning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA
+          path: profile/pin-Deep-Learning.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin My-Certificates
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=My-Certificates&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA
+          path: profile/pin-My-Certificates.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Trophies
+        uses: Erik-Donath/github-profile-trophy@eb0893b31de06841663555d10aa43eb7cf27952f
+        with:
+          username: ${{ github.repository_owner }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          file: profile/trophy.svg
+          theme: onedark
+          max-cols: "7"
+          max-rows: "1"
+          margin-width: "10"
+          no-frame: "true"
+          no-background: "true"
+
+      - name: Commit cards
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git diff --cached --quiet || (git commit -m "Update profile cards" && git push)
