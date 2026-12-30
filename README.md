@@ -218,12 +218,12 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/hima879/food-delivery-time-prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=food-delivery-time-prediction&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="food-delivery-time-prediction" /></a>
-<a href="https://github.com/hima879/Movie-Recommendation-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Movie-Recommendation-System&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Movie-Recommendation-System" /></a>
-<a href="https://github.com/hima879/Machine-learning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Machine-learning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Machine-learning" /></a>
-<a href="https://github.com/hima879/Artificial-Intelligence"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Artificial-Intelligence&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Artificial-Intelligence" /></a>
-<a href="https://github.com/hima879/Deep-Learning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=Deep-Learning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Deep-Learning" /></a>
-<a href="https://github.com/hima879/My-Certificates"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hima879&repo=My-Certificates&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="My-Certificates" /></a>
+<a href="https://github.com/hima879/food-delivery-time-prediction"><img src="./profile/pin-food-delivery-time-prediction.svg" alt="food-delivery-time-prediction" /></a>
+<a href="https://github.com/hima879/Movie-Recommendation-System"><img src="./profile/pin-Movie-Recommendation-System.svg" alt="Movie-Recommendation-System" /></a>
+<a href="https://github.com/hima879/Machine-learning"><img src="./profile/pin-Machine-learning.svg" alt="Machine-learning" /></a>
+<a href="https://github.com/hima879/Artificial-Intelligence"><img src="./profile/pin-Artificial-Intelligence.svg" alt="Artificial-Intelligence" /></a>
+<a href="https://github.com/hima879/Deep-Learning"><img src="./profile/pin-Deep-Learning.svg" alt="Deep-Learning" /></a>
+<a href="https://github.com/hima879/My-Certificates"><img src="./profile/pin-My-Certificates.svg" alt="My-Certificates" /></a>
 
 </div>
 
@@ -394,6 +394,8 @@ Every certificate is organized, with proof, in **[📂 My-Certificates](https://
 
 | | Certification | Issuer |
 |:---:|:---|:---|
+| ☁️ | **[Cloud Computing](https://github.com/hima879/My-Certificates/blob/main/Achievements/Cloud%20Computing%20NPTEL_page-0001.jpg)** (12-week course, Elite + Silver 🥈, 79%) | NPTEL, IIT Kharagpur |
+| 🗂️ | **[Management Information System](https://github.com/hima879/My-Certificates/blob/main/Achievements/MIS%20NPTEL_page-0001.jpg)** (12-week course, Elite, 72%) | NPTEL, IIT Kharagpur |
 | 🤖 | **Generative AI with Machine Learning** (6-week internship) | Remarkskill Education |
 | 🤖 | **AI for Everything** (online internship) | Pantech Prolabs |
 | 📊 | **Data Science with Python** (15-day workshop) | AIBO8 |
@@ -409,6 +411,7 @@ Every certificate is organized, with proof, in **[📂 My-Certificates](https://
 
 ### 🏅 Achievements
 
+[![NPTEL Cloud Computing Silver](https://img.shields.io/badge/NPTEL%20Cloud%20Computing-Elite%20%2B%20Silver%2079%25-C0C0C0?style=for-the-badge)](https://github.com/hima879/My-Certificates/blob/main/Achievements/Cloud%20Computing%20NPTEL_page-0001.jpg)
 [![LeetCode 50 Days](https://img.shields.io/badge/LeetCode-50%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/hima879/My-Certificates/blob/main/Achievements/50-Days-Badge-2026.png)
 [![LeetCode 100 Days](https://img.shields.io/badge/LeetCode-100%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/hima879/My-Certificates/blob/main/Achievements/100-Days-Badge-2026.png)
 [![LeetCode 200 Days](https://img.shields.io/badge/LeetCode-200%20Days%20Badge-FF6B00?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/hima879/My-Certificates/blob/main/Achievements/200-Days-Badge-2026.png)
@@ -430,8 +433,8 @@ Every certificate is organized, with proof, in **[📂 My-Certificates](https://
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hima879&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA&icon_color=2E86C1" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hima879&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DD5FA" alt="Top languages" />
+<img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=hima879&theme=tokyonight&hide_border=true&background=0D1117&ring=6DD5FA&fire=2E86C1&currStreakLabel=6DD5FA" alt="GitHub streak" />
 
@@ -458,7 +461,7 @@ Every certificate is organized, with proof, in **[📂 My-Certificates](https://
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=hima879&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies" />
+<img src="./profile/trophy.svg" alt="trophies" />
 
 </div>
 
